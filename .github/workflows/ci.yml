@@ -18,11 +18,8 @@ permissions:
   id-token: write
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: actions-workflow-metrics
         uses: dev-hato/actions-workflow-metrics@v0.1.0
@@ -63,6 +60,9 @@ jobs:
         with:
           path: './docs'
 
+      - name: NFK Content Pre
+        run: bash ./clean_content.sh
+
       - name: Run Description Generation Script
         timeout-minutes: 30
         run: uv run --no-sync scripts/generate_description/main.py
@@ -71,7 +71,7 @@ jobs:
           PYTHONUNBUFFERED: 1
           PYTHONUTF8: 1
 
-      - name: NFK Content
+      - name: NFK Content Post
         run: bash ./clean_content.sh
 
       - name: Build Static Site
@@ -87,7 +87,7 @@ jobs:
       - name: Bun Post-processing
         run: ./build-bin --dir site
 
-      - name: Deploy to GitHub Pages
+      - name: Deploy to gh-pages
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -108,12 +108,26 @@ jobs:
             git push origin main
           fi
 
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout gh-pages branch
+        uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+
       - name: Setup Pages
         uses: actions/configure-pages@v6
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: site
+          path: .
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
