@@ -1,6 +1,6 @@
 # 立体几何大题真题规律
 
-高考立体几何大题真题规律解析，梳理2020—2026年命题趋势与五大核心模型。拆解建系算角、证明技巧及防错铁律，提供四大底层解题思想与应试策略，助力考生掌握高分密码，稳拿立体几何大题高分。
+高考立体几何大题真题规律解析，揭秘2020—2026年命题趋势与五大核心模型。剖析去规则化载体、逆向动态设问及二面角正弦值考法，提供纯几何与空间向量双轨策略，助力考生掌握建系法则与防错技巧，稳拿高分。
 
 立体几何大题高考真题汇编_1
 
@@ -181,4 +181,4 @@
 
 2026-12-072026-12-07
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
