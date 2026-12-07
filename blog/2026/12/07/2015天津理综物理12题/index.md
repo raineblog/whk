@@ -1,8 +1,8 @@
 # 2015天津理综（物理）12题
 
-本文详细解析2015年天津理综物理第12题压轴题，围绕带电粒子在多层交替电磁复合场中的运动展开。涵盖动能定理、动量微元法、归纳递推及临界相切判据等核心解题思路，给出速度、轨迹半径与出射角通项公式，并深入分析比荷对粒子穿透能力的影响，适合高考物理复习与压轴题突破。
+2015天津理综物理第12题压轴题详解：多层交替电磁复合场中带电粒子运动规律，涵盖动能定理、动量微元递推、通项公式与比荷对穿透能力的影响，助力高考压轴突破。
 
-alt text
+2015天津理综12题
 
 ## 解题和分析
 
@@ -314,4 +314,4 @@ v\_{yn} = v_n\\sin\\theta_n = n\\frac{qBd}{m}
 
 2026-12-072026-12-07
 
-[RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
