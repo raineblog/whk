@@ -128,4 +128,4 @@ P\_{\\text{总}}(I) = k \\cdot I
 
 2026-12-072026-12-07
 
-[RainPPR](https://github.com/RainPPR),  [AIGC](https://www.ibm.com/think/insights/ai-generated-content)
+[RainPPR](https://github.com/RainPPR),  [AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [Bot](mailto:bot@noreply.github.com)
