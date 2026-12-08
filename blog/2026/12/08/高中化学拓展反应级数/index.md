@@ -404,4 +404,4 @@ v = k \\theta = \\frac{k K p}{1 + K p}
 
 2026-12-082026-12-08
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
