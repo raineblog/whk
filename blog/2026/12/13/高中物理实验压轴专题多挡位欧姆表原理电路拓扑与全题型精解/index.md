@@ -799,4 +799,4 @@ R\_{\\text{测}} = \\frac{R\_{\\text{内}}}{R\_{\\text{内}}'} R\_{\\text{真}}
 
 2026-12-132026-12-13
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
