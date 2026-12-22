@@ -67,6 +67,7 @@
 - [高中有机化学进阶知识分类](https://raineblog.dpdns.org/whk/blog/2026/11/22/高中有机化学进阶知识分类/index.md)
 - [高中有机高分子材料全景知识图谱与微项目深度研修指南](https://raineblog.dpdns.org/whk/blog/2026/10/29/高中有机高分子材料全景知识图谱与微项目深度研修指南/index.md)
 - [新高考山东卷物理光热近（光学、热学、近代物理初步）总结热点](https://raineblog.dpdns.org/whk/blog/2026/11/22/新高考山东卷物理光热近光学热学近代物理初步总结热点/index.md)
+- [物理专题笔记：倾斜圆盘临界与水平圆盘连绳双物块模型](https://raineblog.dpdns.org/whk/blog/2026/12/22/物理专题笔记倾斜圆盘临界与水平圆盘连绳双物块模型/index.md)
 - [理想气体压强公式的深度推导与系数](https://raineblog.dpdns.org/whk/blog/2026/11/22/理想气体压强公式的深度推导与系数/index.md)
 - [高中物理实验压轴专题：多挡位欧姆表原理、电路拓扑与全题型精解](https://raineblog.dpdns.org/whk/blog/2026/12/13/高中物理实验压轴专题多挡位欧姆表原理电路拓扑与全题型精解/index.md)
 - [2015天津理综（物理）12题](https://raineblog.dpdns.org/whk/blog/2026/12/07/2015天津理综物理12题/index.md)

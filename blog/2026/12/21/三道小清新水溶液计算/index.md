@@ -1,6 +1,6 @@
 # 三道小清新水溶液计算
 
-本文精讲三道高中化学水溶液平衡计算题，含沉淀转化平衡常数K、硼砂水解离子方程式与pH、AgCl恰好沉淀完全精确浓度。多重平衡叠加、守恒关系与“三段式”分析揭示核心思路，规避易错陷阱，提升计算准确率。
+本文详解三道高中水溶液平衡计算题，涵盖沉淀转化 K、硼砂水解与 pH、AgCl 沉淀计量。重点讲解 Ksp/Ka 守恒、“消耗量+剩余量”模型及等体积稀释、同数量级不忽略等易错点，助力高考压轴题复习，提升计算准确率。
 
 三道小清新水溶液计算-原题速览
 
@@ -275,4 +275,4 @@ c(\\text{Na}^+) + c(\\text{Ag}^+) = c(\\text{NO}\_3^-) + c(\\text{Cl}^-)
 
 2026-12-212026-12-21
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
