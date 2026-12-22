@@ -285,4 +285,4 @@ T \\ge 0, \\qquad 0.4,\\omega^2 - 16 \\le T \\le 0.4,\\omega^2 + 16, \\qquad 0.6
 
 2026-12-222026-12-22
 
-[RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
