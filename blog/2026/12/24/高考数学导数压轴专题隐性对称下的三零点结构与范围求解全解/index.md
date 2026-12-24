@@ -351,4 +351,4 @@ F(x) = a^{-\\frac{x+c}{2}} f(x) = (x - c)\\left(a^{\\frac{x-c}{2}} + a^{-\\frac{
 
 2026-12-242026-12-24
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
