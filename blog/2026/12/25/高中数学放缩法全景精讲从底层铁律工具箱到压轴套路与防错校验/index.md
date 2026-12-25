@@ -792,4 +792,4 @@ q - \\frac{r}{\\sqrt{r/p}} \\le 0 \\iff q \\le \\sqrt{pr}
 
 2026-12-252026-12-25
 
-[RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
