@@ -217,4 +217,4 @@ W\_{\\text{电机}} + W_G = \\Delta E_k \\implies W\_{\\text{电机}} = mgh
 
 2026-12-272026-12-27
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

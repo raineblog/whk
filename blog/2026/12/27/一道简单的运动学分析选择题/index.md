@@ -187,4 +187,4 @@ x\_{\\text{乙}}(3) = 2\\times 3^2 = 18\\text{ m}
 
 2026-12-272026-12-27
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
