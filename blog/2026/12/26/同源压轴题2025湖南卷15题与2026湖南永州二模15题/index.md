@@ -472,4 +472,4 @@ Mv_M + mv_x = 0 \\implies v_M = -\\frac{1}{k}v_x, \\qquad v\_{\\text{rel},x} = v
 
 2026-12-262026-12-26
 
-[RainPPR](https://github.com/RainPPR)
+[RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
