@@ -357,4 +357,4 @@ Q\_{\\text{热}} = f_Q \\cdot \\Delta x_2 = 6 \\times \\frac{1}{3}\\text{ J} = 2
 
 2026-12-282026-12-28
 
-[RainPPR](https://github.com/RainPPR)
+[RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
