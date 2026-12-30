@@ -134,6 +134,6 @@ alt text
 
 - **无效陷阱：** 如本题中的 \\text{Aabb} \\times \\text{aaBb}，每个亲本仅有一对基因处于杂合状态，只能证明分离定律，绝不能证明两对非等位基因之间的自由组合。
 
-2026-11-222026-11-22
+2026-11-222026-12-30
 
-[RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)

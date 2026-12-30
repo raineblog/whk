@@ -338,6 +338,6 @@ F\_{\\text{库}} = mg\\frac{AB}{OA} \\implies \\frac{kq_Aq_B}{r^2} = mg\\frac{r}
 
 **复习建议**：做完这三道题后，你可以专门找两道变式自我检验——① 将第一题的“水平线起始”改为“斜上方起始”或“带异种电荷吸引”；② 将第二题的“垂直纸面向外拉”改为“水平向右拉”，用空间坐标系检验自己是否真正掌握了这类**多维平衡与几何约束模型**！
 
-2026-11-222026-11-22
+2026-11-222026-12-30
 
-[RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)

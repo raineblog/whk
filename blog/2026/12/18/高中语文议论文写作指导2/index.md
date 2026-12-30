@@ -180,6 +180,6 @@
 
 **总而言之：** 高中语文高分议论文的本质，是**用最克制的理性划定概念边界，用最稳固的结构承载辩证交锋，用最凝练的素材驱动因果推演，最终在“小我”的清醒觉醒与“时代”的宏阔脉动之间，奏响深沉而亮堂的思辨回响。** 掌握上述六大模块并反复刻意练习，无论面对何种材料变体，皆可做到提笔有神、落笔成章。
 
-2026-12-182026-12-18
+2026-12-182026-12-30
 
-[RainPPR](https://github.com/RainPPR),  [AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [Bot](mailto:bot@noreply.github.com)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

@@ -355,6 +355,6 @@ Q\_{\\text{热}} = f_Q \\cdot \\Delta x_2 = 6 \\times \\frac{1}{3}\\text{ J} = 2
 
 掌握好\*\*“画过程草图 + 过三大判据 + 画 v\\text{-}t 图像 + 全局能量校验”\*\*这一套组合拳，所有压轴板块题都能稳拿满分！如果有哪一步推导或变式你想继续深挖，可以随时告诉我。
 
-2026-12-282026-12-28
+2026-12-282026-12-30
 
-[RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

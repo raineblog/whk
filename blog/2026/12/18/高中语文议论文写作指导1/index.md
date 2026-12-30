@@ -172,6 +172,6 @@
 
 掌握这套“防御立意 + 阶梯骨架 + 五步论证”的组合拳，无论材料是宏大叙事、文化意象还是新锐科技，你都能稳稳接住并写出既有逻辑骨气、又有时代温度的高分议论文。
 
-2026-12-182026-12-18
+2026-12-182026-12-30
 
-[RainPPR](https://github.com/RainPPR),  [AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [Bot](mailto:bot@noreply.github.com)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

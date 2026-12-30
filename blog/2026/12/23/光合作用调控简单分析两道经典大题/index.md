@@ -168,6 +168,6 @@
 - *示例（第一题第 3 问）*：缺失 KEA3 蛋白（**起点**） \\to 强光转弱光时 \\text{H}^+ 不能及时外流、\\Delta\\text{pH} 降得慢（**直接过程**） \\to NPQ 不及时关闭、ATP/NADPH 和暗反应受限（**代谢环节**） \\to 有机物积累少、长势矮小（**宏观表型**）。
 - *示例（第二题第 4 问）*：抓住\*\*“既……又……”/“避免……在……的同时……”\*\*的平衡句式，把题目给出的正反两面信息全部落进踩分点中。
 
-2026-12-232026-12-23
+2026-12-232026-12-30
 
-[RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

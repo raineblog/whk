@@ -298,6 +298,6 @@
 - **温度控制**：并非升温速率快就越好！遇到 **\\text{NH}\_4\\text{HCO}\_3、\\text{H}\_2\\text{O}\_2、氨水、浓盐酸** 等易分解或易挥发物质时，必须控制温度**防止分解/挥发/副反应水解**。
 - **离子方程式细节**：遇到 **\\text{NH}\_3\\cdot\\text{H}\_2\\text{O}**（弱碱）、**\\text{HF}**（弱酸）、**\\text{H}\_2\\text{SO}\_3** 等弱电解质时，务必**保留分子式，不能拆成离子**（第 3 题 C 项高频考点）。
 
-2026-12-282026-12-28
+2026-12-282026-12-30
 
-[RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

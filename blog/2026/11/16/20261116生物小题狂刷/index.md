@@ -466,6 +466,6 @@ alt text
 
    > 自测核对要点：① 血液组织中**哺乳动物（人）成熟的红细胞**没有细胞核和线粒体，**不含 \\text{DNA}**；② 生殖器官组织中经减数分裂形成的\*\*生殖细胞（精细胞/精子、卵细胞）\*\*核 \\text{DNA} 及染色体数目减半，只含一半等位区带；③ 个别体细胞可能发生基因突变或染色体变异。
 
-2026-11-162026-11-16
+2026-11-162026-12-30
 
-[RainPPR](https://github.com/RainPPR),  [AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [Bot](mailto:bot@noreply.github.com)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

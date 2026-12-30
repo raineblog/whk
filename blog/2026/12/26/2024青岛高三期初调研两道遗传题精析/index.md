@@ -191,6 +191,6 @@
 | **个体致死** vs **配子致死**       | **合子/胚胎致死**（如 \\mathrm{X^B Y} 死）：直接导致**雌∶雄比例失衡**（如 2∶1），且缺特定性别表型。 **配子致死**（如含 \\mathrm{X^B} 精子死）：**雌∶雄比例仍为 1∶1**（只要 Y 精子正常），只改变雌性表型分布。 | 第一题致死类型判断      |
 | **两对基因均不位于 Y 上**          | 排除了 Y 非同源区段和 X/Y 同源区段，**但不能排除两对基因同在 X 染色体上发生连锁**。                                                                                                                           | 第二题 C、D 项核心逻辑  |
 
-2026-12-262026-12-26
+2026-12-262026-12-30
 
-[RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

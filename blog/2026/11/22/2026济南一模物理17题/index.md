@@ -522,6 +522,6 @@ y_n = \\begin{cases} -(n-1)(n+2)L & (n = 1, 3, 5, \\dots) \\ -n(n-1)L & (n = 2, 
 - n=2：y_2 = -2(1)L = -2L（对应 Q 点，正确）；
 - n=3：y_3 = -(2)(5)L = -10L（等于 Q 点 -2L 再加上第 1 次电场位移 -8L，正确）。
 
-2026-11-222026-11-22
+2026-11-222026-12-30
 
 [AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)

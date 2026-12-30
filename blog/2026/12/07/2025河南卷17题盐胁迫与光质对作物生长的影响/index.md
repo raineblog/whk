@@ -126,6 +126,6 @@ P\_{\\text{总}}(I) = k \\cdot I
    - 若只拿“胁迫+处理（④）”对比“胁迫+正常（③）”，只能看**有无缓解作用**，绝对不能看**是否完全抵消**（缺正常空白对照①）；
    - 当处理因子（如单质光②）本身对生理指标有显著影响时，最严密的实验结论必须同时参照①②③④四组，不能仅凭④的数值恰好接近①就草率下结论。
 
-2026-12-072026-12-07
+2026-12-072026-12-30
 
-[RainPPR](https://github.com/RainPPR),  [AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [Bot](mailto:bot@noreply.github.com)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

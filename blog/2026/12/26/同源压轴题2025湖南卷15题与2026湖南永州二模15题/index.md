@@ -470,6 +470,6 @@ Mv_M + mv_x = 0 \\implies v_M = -\\frac{1}{k}v_x, \\qquad v\_{\\text{rel},x} = v
 
 > **总结一句话：** 解决“光滑轨道滑杆 + 轻绳摆球”综合题的黄金法则就是——**看清有没有瞬态冲击（有则分段并用动量定理），牢抓两个不变量（水平动量守恒 & 相对速度垂直于绳），分清绝对与相对，算完必做 k\\to\\infty 极限回归检验！**
 
-2026-12-262026-12-26
+2026-12-262026-12-30
 
-[RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
