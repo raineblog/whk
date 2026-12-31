@@ -1100,4 +1100,4 @@ MⅡ 期卵母细胞（显微操作去纺锤体—染色体复合物）┘
 
 2026-12-312026-12-31
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

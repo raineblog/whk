@@ -252,4 +252,4 @@ T\\sin\\theta = m\\omega^2 L\\sin\\theta \\implies T = mL\\omega^2
 
 2026-12-312026-12-31
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
