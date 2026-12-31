@@ -394,4 +394,4 @@ F\_{\\text{阻}} = f + mg\\sin 30^\\circ = f + \\frac{1}{2}mg
 
 2026-12-302026-12-30
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
