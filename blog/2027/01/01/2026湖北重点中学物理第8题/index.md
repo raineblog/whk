@@ -216,4 +216,4 @@ PA = 10\\left|\\sin\\left(\\frac{\\phi + 30^\\circ}{2}\\right)\\right|, \\qquad 
 
 2027-01-012027-01-01
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

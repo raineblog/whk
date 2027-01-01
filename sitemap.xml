@@ -346,6 +346,11 @@
         <changefreq>daily</changefreq>
     </url>
     <url>
+        <loc>https://raineblog.dpdns.org/whk/blog/2027/01/01/2025%E5%8D%97%E6%98%8C%E6%B5%8B%E8%AF%95%E7%AC%AC10%E9%A2%98%E7%94%B5%E7%A3%81%E6%84%9F%E5%BA%94%E5%85%A8%E6%99%AF%E5%9F%BA%E7%A1%80%E6%A3%80%E6%B5%8B/</loc>
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
         <loc>https://raineblog.dpdns.org/whk/blog/2026/12/26/%E5%90%8C%E6%BA%90%E5%8E%8B%E8%BD%B4%E9%A2%982025%E6%B9%96%E5%8D%97%E5%8D%B715%E9%A2%98%E4%B8%8E2026%E6%B9%96%E5%8D%97%E6%B0%B8%E5%B7%9E%E4%BA%8C%E6%A8%A115%E9%A2%98/</loc>
         <lastmod>2026-12-30</lastmod>
         <changefreq>daily</changefreq>
@@ -1383,6 +1388,10 @@
         <changefreq>daily</changefreq>
     </url>
     <url>
+        <loc>https://raineblog.dpdns.org/whk/blog/page/13/</loc>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
         <loc>https://raineblog.dpdns.org/whk/blog/archive/2026/page/2/</loc>
         <changefreq>daily</changefreq>
     </url>
@@ -1544,6 +1553,10 @@
     </url>
     <url>
         <loc>https://raineblog.dpdns.org/whk/blog/author/AIGC/page/11/</loc>
+        <changefreq>daily</changefreq>
+    </url>
+    <url>
+        <loc>https://raineblog.dpdns.org/whk/blog/author/AIGC/page/12/</loc>
         <changefreq>daily</changefreq>
     </url>
 </urlset>
