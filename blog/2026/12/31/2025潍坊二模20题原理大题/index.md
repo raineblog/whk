@@ -365,6 +365,6 @@ M\_{22} - 3M\_{12} + 2M\_{11} = 2p + q + 2h > 0 \\implies \\frac{\\mathrm{d}(\\x
 
    在多重平衡中，单看某产物曲线的上升或下降无法判定某一条独立反应的 v\_{\\text{正}} 与 v\_{\\text{逆}} 大小，唯一可靠的办法是在**相同温度**下计算该反应的 Q 并与 K 比较：Q < K \\implies v\_{\\text{正}} > v\_{\\text{逆}}，Q = K \\implies v\_{\\text{正}} = v\_{\\text{逆}}，Q > K \\implies v\_{\\text{正}} < v\_{\\text{逆}}。
 
-2026-12-312026-12-31
+2026-12-312027-01-01
 
-[RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
