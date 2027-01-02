@@ -4,7 +4,7 @@
 
 2026日照一模物理18题
 
-## 一、 题设条件梳理与前置分析
+## 一、题设条件梳理与前置分析
 
 1. **摩擦力计算**\
    导体棒对导轨的正压力 N = mg\\cos\\theta，动摩擦因数 \\mu = 0.2\\tan\\theta，因此滑动摩擦力大小为：
@@ -19,7 +19,7 @@
    - 第（1）问仅闭合 S_1：纯电阻单回路（L 断路）。
    - 第（2）问仅闭合 S_2：纯理想电感单回路（R 断路），总电阻为 0。
 
-## 二、 第（1）问详解
+## 二、第（1）问详解
 
 ### ① 磁感应强度 B 随时间 t 变化的函数表达式
 
@@ -114,7 +114,7 @@ I = \\frac{E}{R} = \\frac{4B_0 d^2 gt_0\\sin\\theta}{R\\left(5d + 2gt_0^2\\sin\\
 
 因此感应电动势 E = \\lim\\limits\_{\\Delta t \\to 0}\\dfrac{|\\Delta\\Phi'|}{\\Delta t} = B(t_0) d v_0，代入数据得同样结果 I = \\dfrac{4B_0 d^2 gt_0\\sin\\theta}{R(5d + 2gt_0^2\\sin\\theta)}。
 
-## 三、 第（2）问详解
+## 三、第（2）问详解
 
 ### 核心前置关系：电流、位移与安培力的线性关系
 
@@ -312,7 +312,7 @@ W_A = -\\frac{B_0 d,(I_a + I_b)}{2}(x_b - x_a) = -\\frac{B_0 d,(I_a + I_b)}{2} \
 
    检验得 t_2 时刻 mg\\sin\\theta - F_A(t_2) = 0.2mg\\sin\\theta = f\_{\\mathrm{m}}，故 t \\ge t_2 后棒保持静止 x(t) \\equiv x_2，回路电流保持恒定 I(t) \\equiv \\dfrac{4mg\\sin\\theta}{5B_0 d}。
 
-## 四、 易错点剖析与命题亮点
+## 四、易错点剖析与命题亮点
 
 1. **第（1）②问常见误区**
    - **误区**：以为棒静止就没有切割磁感线，所以电流为 0。
@@ -326,7 +326,7 @@ W_A = -\\frac{B_0 d,(I_a + I_b)}{2}(x_b - x_a) = -\\frac{B_0 d,(I_a + I_b)}{2} \
    - 第 2 次折返点（上止点）：x_2 / x_0 = 4c。若 4c \\ge 1 - c \\iff c \\ge \\dfrac{1}{5} = 0.2，则在反弹 1 次后即停！
    - 更一般地，当 \\dfrac{1}{2n+1} \\le c < \\dfrac{1}{2n-1} 时，棒恰好在第 n 个半周期折返点永久静止。本题选取 c = 0.2 = \\dfrac{1}{5}，**恰好卡在“下滑一次反弹一次后，精准停在自锁区下边界”的临界点上**——既考查了第一次反弹的判定，又让计算在第二个半周期优雅收尾，数值极美！
 
-## 五、 最终答案汇总
+## 五、最终答案汇总
 
 - **（1）**\
   ① 磁感应强度随时间变化的表达式：B = \\dfrac{5B_0 d}{5d + 2gt^2\\sin\\theta}（或写作 \\dfrac{B_0 d}{d + 0.4gt^2\\sin\\theta}）\
@@ -335,6 +335,6 @@ W_A = -\\frac{B_0 d,(I_a + I_b)}{2}(x_b - x_a) = -\\frac{B_0 d,(I_a + I_b)}{2} \
   ① 导体棒下滑的最大距离：x\_{\\mathrm{m}} = \\dfrac{8mgL\\sin\\theta}{5B_0^2 d^2}（或写作 \\dfrac{1.6mgL\\sin\\theta}{B_0^2 d^2}）\
   ② 稳定时回路中的电流大小：I = \\dfrac{4mg\\sin\\theta}{5B_0 d}（或写作 \\dfrac{0.8mg\\sin\\theta}{B_0 d}）
 
-2026-12-242026-12-24
+2026-12-242027-01-02
 
 [AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

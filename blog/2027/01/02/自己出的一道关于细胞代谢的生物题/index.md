@@ -12,7 +12,7 @@
 - **2. B**
 - **3. D**
 
-## 一、 背景材料精析
+## 一、背景材料精析
 
 先提炼题干材料中的关键信息（这是解答第 2、3 题的“题眼”）：
 
@@ -43,7 +43,7 @@
    线粒体基质（H+ 浓度低，pH 高）
 ```
 
-## 二、 逐题详细解析
+## 二、逐题详细解析
 
 ### 第 1 题（答案：D）
 
@@ -148,7 +148,7 @@
 
     - 因此无论从高中标准模型还是严谨生理学角度，**“结合表格数据可知，实验期间乙组合成的 ATP 总量一定低于甲组”** 均是不合理的！
 
-## 三、 核心知识与高考易错点全面总结
+## 三、核心知识与高考易错点全面总结
 
 ### 1. 细胞结构、分裂与跨膜运输辨析（对应第 1 题）
 
@@ -223,4 +223,4 @@
 
 2027-01-022027-01-02
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
