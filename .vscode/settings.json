@@ -20,5 +20,13 @@
     "editor.formatOnPaste": false,
     "editor.formatOnType": true,
     "markdown.validate.enabled": true,
-    "markdown.validate.referenceLinks.enabled": "ignore"
+    "markdown.validate.referenceLinks.enabled": "ignore",
+    "[markdown]": {
+        "editor.quickSuggestions": {
+            "other": "on",
+            "comments": "on",
+            "strings": "on"
+        }
+    },
+    "editor.snippetSuggestions": "top" // 把你的代码片段排在提示列表最顶部
 }
