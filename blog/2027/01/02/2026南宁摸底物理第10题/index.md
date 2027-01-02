@@ -252,4 +252,4 @@ D = \\frac{12}{12}D, \\qquad bD = 2.5D = \\frac{30}{12}D
 
 2027-01-022027-01-02
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)

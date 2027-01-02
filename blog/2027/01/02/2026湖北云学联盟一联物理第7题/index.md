@@ -153,4 +153,4 @@ E_1 = \\frac{k q_1}{r_1^2} = \\frac{k \\left(Q \\frac{r_1^3}{R^3}\\right)}{r_1^2
 
 2027-01-022027-01-02
 
-[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR)
+[AIGC](https://www.ibm.com/think/insights/ai-generated-content),  [RainPPR](https://github.com/RainPPR),  [Bot](mailto:bot@noreply.github.com)
